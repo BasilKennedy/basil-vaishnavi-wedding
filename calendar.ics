@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Basil and Vaishnavi//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-ceremony-20270131@basil-vaishnavi
+DTSTAMP:20261207T000000Z
+DTSTART:20270131T093000Z
+DTEND:20270131T113000Z
+SUMMARY:Wedding of Basil & Vaishnavi
+LOCATION:Chengannur Old Syrian Church\, Chengannur\, Kerala
+DESCRIPTION:Wedding ceremony at 3:00 PM. Directions: https://maps.app.goo.gl/XyJao5BJiZMN9wFV7
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding-reception-20270131@basil-vaishnavi
+DTSTAMP:20261207T000000Z
+DTSTART:20270131T123000Z
+DTEND:20270131T160000Z
+SUMMARY:Reception · Basil & Vaishnavi
+LOCATION:Believers Convention Centre\, Thiruvalla\, Kerala
+DESCRIPTION:Wedding reception at 6:00 PM. Directions: https://maps.app.goo.gl/6mWsi3GkBcLPdddx9
+END:VEVENT
+END:VCALENDAR
